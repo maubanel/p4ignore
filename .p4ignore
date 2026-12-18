@@ -1,0 +1,73 @@
+# DMAE starter .p4ignore for Unreal projects
+# Rename to .p4ignore at the root of the stream. Every rule here should be
+# explainable by someone on the team. Test any change with:
+#   p4 ignores -v -i path/to/file
+# Ignore rules only stop NEW adds. Files already submitted stay tracked
+# until they are deleted (or obliterated by an admin).
+
+# ---- Unreal: generated on each machine, never submit ----
+# A folder rule without a leading / matches at any depth,
+# so these also cover Plugins/*/Intermediate and so on.
+Intermediate/
+Saved/
+DerivedDataCache/
+# Live Coding patch files (written next to the editor DLLs)
+*.patch_*
+# Binaries/ is NOT ignored: programmers submit the compiled editor DLLs
+# (and their .pdb debug files) so artists don't need a compiler.
+
+# ---- IDE and project files Unreal regenerates ----
+.vs/
+.vscode/
+.idea/
+RiderLink/
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.*
+*.csproj.*
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.code-workspace
+*.xcodeproj
+*.xcworkspace
+/Makefile
+/CMakeLists.txt
+
+# ---- Art tool backups and autosaves ----
+# Blender
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+# Maya
+incrementalSave/
+*.swatches
+# Houdini
+backup/
+
+# ---- Operating system clutter ----
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+*~
+*.tmp
+
+# ---- Local settings: personal, may hold passwords or keys ----
+.p4config
+p4config.txt
+.claude/
+.env
+
+# ---- Python tools ----
+.venv/
+__pycache__/
+*.pyc
+
+# ---- Other version control ----
+.git/
