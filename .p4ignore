@@ -33,6 +33,8 @@ RiderLink/
 *.VC.db
 *.VC.opendb
 *.code-workspace
+# Visual Studio installer settings: some of the team use Rider or VS Code
+.vsconfig
 *.xcodeproj
 *.xcworkspace
 /Makefile
